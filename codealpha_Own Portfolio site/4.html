@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radhika Raparti | BBA(CA) Graduate</title>
+    <meta name="description" content="Professional portfolio of Radhika Raparti, BBA(CA) graduate from Modern College, Pune">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5",
+                        secondary: "#1E293B"
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(90deg, #4F46E5, #9333EA);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold gradient-text">Radhika Raparti</a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="hover:text-primary transition">About</a>
+                    <a href="#education" class="hover:text-primary transition">Education</a>
+                    <a href="#skills" class="hover:text-primary transition">Skills</a>
+                    <a href="#projects" class="hover:text-primary transition">Projects</a>
+                    <a href="#contact" class="hover:text-primary transition">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-toggle">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            <div class="md:hidden hidden mt-4" id="mobile-menu">
+                <a href="#about" class="block py-2 hover:text-primary">About</a>
+                <a href="#education" class="block py-2 hover:text-primary">Education</a>
+                <a href="#skills" class="block py-2 hover:text-primary">Skills</a>
+                <a href="#projects" class="block py-2 hover:text-primary">Projects</a>
+                <a href="#contact" class="block py-2 hover:text-primary">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Hi, I'm <span class="gradient-text">Radhika Raparti</span></h1>
+                <h2 class="text-2xl md:text-3xl font-semibold mb-6 text-gray-600">BBA(CA) Graduate</h2>
+                <p class="text-lg mb-8 text-gray-600">Aspiring professional with strong foundation in computer applications and business administration.</p>
+                <div class="flex space-x-4">
+                    <a href="#contact" class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-opacity-90 transition">Contact Me</a>
+                    <a href="#projects" class="border border-primary text-primary px-6 py-3 rounded-lg hover:bg-primary hover:text-white transition">View Projects</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative">
+                    <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-xl">
+                        <img src="image.jpg" alt="Radhika Raparti" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-4 -right-4 bg-white p-4 rounded-lg shadow-md">
+                        <p class="font-bold">Modern College</p>
+                        <p class="text-sm text-gray-600">Pune</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center"><span class="gradient-text">About Me</span></h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                    <div class="w-64 h-64 rounded-lg overflow-hidden shadow-lg">
+                        <img src="aboutus.png" alt="About Radhika" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <div class="md:w-2/3 md:pl-12">
+                    <p class="text-lg mb-6">I'm a recent BBA(CA) graduate from Modern College of Arts, Science and Commerce, Ganeshkhind, Pune with a passion for combining business knowledge with technical skills.</p>
+                    <p class="text-lg mb-6">My academic journey has equipped me with a strong foundation in both business administration and computer applications, making me uniquely positioned to bridge the gap between business needs and technological solutions.</p>
+                    <p class="text-lg mb-6">I'm eager to apply my knowledge in real-world scenarios and contribute to organizational success through my analytical skills and technical capabilities.</p>
+                    <div class="flex flex-wrap gap-4 mt-8">
+                        <div class="bg-gray-100 px-4 py-2 rounded-lg">
+                            <p class="font-semibold">Analytical Thinking</p>
+                        </div>
+                        <div class="bg-gray-100 px-4 py-2 rounded-lg">
+                            <p class="font-semibold">Problem Solving</p>
+                        </div>
+                        <div class="bg-gray-100 px-4 py-2 rounded-lg">
+                            <p class="font-semibold">Team Player</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center"><span class="gradient-text">Education</span></h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold">Bachelor of Business Administration (Computer Applications)</h3>
+                            <p class="text-gray-600">Modern College of Arts, Science and Commerce, Ganeshkhind, Pune</p>
+                        </div>
+                        <div class="bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-full text-sm font-semibold">
+                            2025 - 2026
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <p class="text-gray-700">Key coursework:</p>
+                        <ul class="list-disc pl-5 mt-2 space-y-1">
+                            <li>Business Management</li>
+                            <li>Financial Accounting</li>
+                            <li>Database Management Systems</li>
+                            <li>Programming Fundamentals</li>
+                            <li>E-Commerce</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold">Higher Secondary Certificate (HSC)</h3>
+                            <p class="text-gray-600">Maharashtra State Board</p>
+                        </div>
+                        <div class="bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-full text-sm font-semibold">
+                            2022 - 2023
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <p class="text-gray-700">Commerce with Computer Science</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center"><span class="gradient-text">Skills</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Technical Skills -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary bg-opacity-10 p-2 rounded-lg mr-4">
+                            <i class="fas fa-laptop-code text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Technical Skills</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div>
+                            <p class="font-medium">MS Office Suite</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-medium">Tally ERP</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-medium">HTML/CSS</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-medium">Database Management</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Skills -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary bg-opacity-10 p-2 rounded-lg mr-4">
+                            <i class="fas fa-chart-line text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Business Skills</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div>
+                            <p class="font-medium">Financial Accounting</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-medium">Business Communication</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-medium">Marketing Fundamentals</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-medium">Project Management</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary bg-opacity-10 p-2 rounded-lg mr-4">
+                            <i class="fas fa-users text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Soft Skills</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div>
+                            <p class="font-medium">Communication</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-medium">Teamwork</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-medium">Time Management</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-medium">Problem Solving</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                <div class="bg-primary h-2.5 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center"><span class="gradient-text">Academic Projects</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                    <div class="h-48 overflow-hidden">
+                        <img src="scholarship.jpg" alt="ScholarLink" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">ScholarLink</h3>
+                        <p class="text-gray-600 mb-4">We are working on a application that will provide information about scholarships and schemes to children of class 10th and 12th, as to which private and government scholarships and schemes are available for them They will also
+                            get to know all this information. And after filling and submitting the form, they can also track where the form is right now.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+
+                        </div>
+                        <a href="#" class="text-primary font-medium hover:underline">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center"><span class="gradient-text">Get In Touch</span></h2>
+            <div class="max-w-4xl mx-auto flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <h3 class="text-xl font-bold mb-4">Contact Information</h3>
+                    <p class="mb-6">I'm interested in entry-level opportunities where I can apply my BBA(CA) knowledge. Feel free to reach out!</p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-primary bg-opacity-10 p-2 rounded-lg mr-4">
+                                <i class="fas fa-envelope text-primary"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium">Email</p>
+                                <p class="text-gray-600">radhikaraparti745@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-primary bg-opacity-10 p-2 rounded-lg mr-4">
+                                <i class="fas fa-phone-alt text-primary"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium">Phone</p>
+                                <p class="text-gray-600">+91 9096920231</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-primary bg-opacity-10 p-2 rounded-lg mr-4">
+                                <i class="fas fa-map-marker-alt text-primary"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium">Location</p>
+                                <p class="text-gray-600">Pune, Maharashtra</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
